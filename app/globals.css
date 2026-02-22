@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --color-saffron: #FF6B00;
+  --color-saffron-dark: #E05500;
+  --color-saffron-light: #FF8A33;
+  --color-maroon: #800020;
+  --color-maroon-dark: #5C0017;
+  --color-gold: #C5930A;
+  --color-gold-light: #E8B931;
+  --color-cream: #FFF8F0;
+  --color-parchment: #F5EFE6;
+  --color-charcoal: #1A1A1A;
+  --color-body-text: #3D3D3D;
+  --color-card: #FFFFFF;
+
+  --font-hindi: "Noto Sans Devanagari", "Tiro Devanagari Hindi", sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-charcoal);
+}
+
+::selection {
+  background-color: #FF6B00;
+  color: white;
+}
